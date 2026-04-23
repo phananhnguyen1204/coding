@@ -206,3 +206,16 @@ Total points = **25**
 Output:
 
 Player 2 wins the trick (25 points)
+
+# 👥 Friend Recommender System
+
+## 📖 Overview
+
+You are given a partially implemented social network system that supports users and friendships. However, the system contains **bugs and incomplete functionality**.
+
+Your goal is to:
+
+1. Understand the existing code
+2. Fix bugs in the social network logic
+3. Implement a friend recommendation system
+4. Optimize your solution for performance
